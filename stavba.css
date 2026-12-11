@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+}
+
+h1 {
+   color: #1F4E79;
+   text-align: center;
+}
+
+.stavba {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid #1F4E79;
+}
+
+h2 {
+    color: #1F4E79;
+}
+
+img {
+    width: 300px;
+}
+
+.lokacija {
+    background-color: #eeeeee;
+    padding: 10px;
+}
